@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Bean definitions go here -->
+    <bean id="alien" class="org.example.Alien">
+<!--        for setter injection-->
+<!--        <property name="age" value="22"/>     -->
+<!--        <property name="lap" ref="laptop"/>  for reference -->
+
+<!--        for constructor injection (1) -->
+        <constructor-arg index="0" value="21"/>
+        <constructor-arg index="1" value="200000"/>
+        <constructor-arg index="2" ref="laptop"/>
+
+<!--         for constructor injection (2) -->
+<!--        <constructor-arg name="age" value="21"/>-->
+<!--        <constructor-arg name="salary" value="200000"/>-->
+<!--        <constructor-arg name="lap" ref="laptop"/>-->
+
+
+    </bean>
+
+    <bean id="laptop" class="org.example.Laptop">
+    </bean>
+
+</beans>
